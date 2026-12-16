@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mario Renteria-Pinon | Research</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<!-- Icons for the profile links -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
 <style>
 /* NMSU colors: https://brand.nmsu.edu/color/ */
 :root{color-scheme:light;--crimson:#8C0B42;--sand:#D7C9C4;--bg:var(--sand);--side:var(--crimson);--text:#231f20;--muted:#48494c;--head:var(--crimson);--link:var(--crimson);--line:#B6A5AD;--box:#e7dfdc}
@@ -20,6 +23,7 @@ h2{margin:32px 0 12px;font-size:1.35rem;border-bottom:1px solid var(--line);padd
 aside{background:var(--side);color:#fff;padding:24px;position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;font-size:.95rem;line-height:1.45}
 aside h1{font-size:1.4rem}
 aside a{color:#fff}
+aside a i{width:1.4em;margin-right:6px;text-align:center}
 .logo{display:block;margin:0 -8px 20px;font-weight:600}
 .logo img{display:block;width:100%;max-width:280px;height:auto}
 .photo{width:auto;height:min(220px,26vh);aspect-ratio:9/11;object-fit:cover;background:var(--line);display:block;margin:0 auto 12px}
@@ -35,11 +39,21 @@ figure{margin:0}
 .gallery img,.chip{width:100%;aspect-ratio:1;object-fit:contain;background:var(--box)}
 .chip{display:grid;place-items:center;color:var(--muted)}
 figcaption{color:var(--muted);margin-top:6px}
+figcaption strong,figcaption span{display:block}
+figcaption strong{color:var(--text)}
+.gallery a{display:block}
 #theme{margin-left:auto;margin-bottom:6px;width:34px;height:34px;padding:0;font:1.1rem/1 system-ui,sans-serif;color:var(--link);background:transparent;border:1px solid var(--link);border-radius:50%;cursor:pointer}
 .pubs{list-style:none;padding:0}
 .pubs li{margin-bottom:20px}
 .pubs a,.pubs span{display:block}
 .pubs a{font-weight:600}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.course{display:flex;flex-direction:column;background:var(--box);border-top:5px solid var(--side);border-radius:6px;padding:16px}
+.course p,.course h3{margin:0}
+.course .code{font:600 1.5rem/1.3 "Source Serif 4",Georgia,serif;color:var(--head)}
+.course .level{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.terms{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:auto 0 0;padding:0}
+.terms li{margin:0;padding:1px 10px;border:1px solid var(--link);border-radius:99px;font-size:.85rem}
 @media (max-width:700px){.wrap{grid-template-columns:1fr}aside{position:static;height:auto}main{padding:16px 20px}}
 </style>
 <script>
@@ -60,10 +74,10 @@ document.documentElement.dataset.theme=saved||(matchMedia('(prefers-color-scheme
   <p>Assistant Professor</p>
   <p>Klipsch School of Electrical and Computer Engineering</p>
   <p>New Mexico State University</p>
-  <p>marior3 [at] nmsu [dot] edu</p>
-  <p><a href="https://scholar.google.com/citations?user=bsETQGgAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a></p>
-  <p><a href="https://www.linkedin.com/in/mario-renteria-pinon">LinkedIn</a></p>
-  <p><a href="https://github.com/mario-renteria-pinon">GitHub</a></p>
+  <p><a href="mailto:marior3@nmsu.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i>marior3@nmsu.edu</a></p>
+  <p><a href="https://scholar.google.com/citations?user=bsETQGgAAAAJ&amp;hl=en&amp;oi=ao"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></p>
+  <p><a href="https://www.linkedin.com/in/mario-renteria-pinon"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></p>
+  <p><a href="https://github.com/mario-renteria-pinon"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></p>
 </aside>
 <main>
 <nav>
@@ -116,14 +130,46 @@ document.documentElement.dataset.theme=saved||(matchMedia('(prefers-color-scheme
 <section id="chips">
   <h2>Chip Gallery</h2>
   <div class="gallery">
-    <!-- For each chip, replace the placeholder div with: <img src="chip1.jpg" alt="Describe the chip"> -->
+    <!-- Keep the image files in the same folder as this page -->
     <figure>
-      <div class="chip">Image coming soon</div>
-      <figcaption>Chip name, process, year</figcaption>
+      <a href="TinyTapeout26.jpeg"><img src="TinyTapeout26.jpeg" alt="Layout of a Tiny Tapeout shared chip with many designs inside a pad ring"></a>
+      <figcaption>
+        <strong>Process: IHP SG13G2 130 nm BiCMOS</strong>
+        <span>Charge Redistribution SAR ADC controller (Tiny Tapeout)</span>
+        <span>Josue Olivos, Mario Renteria-Pinon</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="Trunc_Privacy.png"><img src="Trunc_Privacy.png" alt="Layout of the truncation and privacy chip"></a>
+      <figcaption>
+        <strong>Process: SkyWater 130B</strong>
+        <span>Chip description</span>
+        <span>Authors</span>
+      </figcaption>
     </figure>
     <figure>
       <div class="chip">Image coming soon</div>
-      <figcaption>Chip name, process, year</figcaption>
+      <figcaption>
+        <strong>Process: SkyWater 130A</strong>
+        <span>Chip description</span>
+        <span>Authors</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="LC2ADC_Chip.jpg"><img src="LC2ADC_Chip.jpg" alt="Die photo of the LC2ADC chip, with a 390 by 440 micrometer close-up of its digital logic, analog circuits and capacitor arrays"></a>
+      <figcaption>
+        <strong>Process: TSMC 180 nm</strong>
+        <span>Chip description</span>
+        <span>Authors</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="Amplifiers_Chip.png"><img src="Amplifiers_Chip.png" alt="Die photo of amplifier circuits, with a 295 by 150 micrometer area outlined"></a>
+      <figcaption>
+        <strong>Process: TSMC 180 nm</strong>
+        <span>Chip description</span>
+        <span>Authors</span>
+      </figcaption>
     </figure>
   </div>
 </section>
@@ -134,25 +180,98 @@ document.documentElement.dataset.theme=saved||(matchMedia('(prefers-color-scheme
     <li>
       <a href="https://doi.org/10.1109/JETCAS.2026.3735211">SPORT: Spherical-PSNR–Optimized tRuncaTion for Power-Efficient 360-Degree Video Systems</a>
       <span>M. S. Hossain, H. R. Hemel, K. Mooney, Y. Xu, W. Oswald, <strong>M. Renteria-Pinon</strong>, H. Das, Z. Pei, J. Wang, and N. Gong</span>
-      <span><em>IEEE Journal on Emerging and Selected Topics in Circuits and Systems</em>, 2026</span>
+      <span><em>IEEE Journal on Emerging and Selected Topics in Circuits and Systems</em>, 2026 (early access)</span>
     </li>
     <li>
       <a href="https://doi.org/10.1109/ACCESS.2026.3732565">Flexible Bit-Truncation Memory for Approximate Applications on the Edge</a>
       <span>W. Oswald, <strong>M. Renteria-Pinon</strong>, M. S. Hossain, K. Mooney, M. B. Hossain, D. Diggs, Y. Xu, M. Shaban, J. Wang, and N. Gong</span>
       <span><em>IEEE Access</em>, 2026</span>
     </li>
+    <li>
+      <a href="https://doi.org/10.1109/TCSII.2025.3569147">Low-Cost Low-Power Failure-Tunable Memory for Differential Privacy</a>
+      <span>K. Mooney, <strong>M. Renteria-Pinon</strong>, S. Haq, H. Das, J. Liu, and N. Gong</span>
+      <span><em>IEEE Transactions on Circuits and Systems II: Express Briefs</em>, 2025</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.1109/TBCAS.2023.3296529">Second-Order Level-Crossing Sampling Analog to Digital Converter for Electrocardiogram Delineation and Premature Ventricular Contraction Detection</a>
+      <span>X. Tang, <strong>M. Renteria-Pinon</strong>, and W. Tang</span>
+      <span><em>IEEE Transactions on Biomedical Circuits and Systems</em>, 2023</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.1109/TCSII.2023.3238279">Dynamic Predictive Sampling Analog to Digital Converter for Sparse Signal Sensing</a>
+      <span>X. Tang, <strong>M. Renteria-Pinon</strong>, and W. Tang</span>
+      <span><em>IEEE Transactions on Circuits and Systems II: Express Briefs</em>, 2023</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.1109/JSEN.2023.3243460">Real-Time In-Sensor Slope Level-Crossing Sampling for Key Sampling Points Selection for Wearable and IoT Devices</a>
+      <span><strong>M. Renteria-Pinon</strong>, X. Tang, and W. Tang</span>
+      <span><em>IEEE Sensors Journal</em>, 2023</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.3390/jlpea11030031">Implementation of Power-Efficient Class AB Miller Amplifiers Using Resistive Local Common-Mode Feedback</a>
+      <span>A. Paul, <strong>M. Renteria-Pinon</strong>, J. Ramirez-Angulo, R. Bolaños-Pérez, H. Vázquez-Leal, J. Huerta-Chua, and A. Diaz-Sánchez</span>
+      <span><em>Journal of Low Power Electronics and Applications</em>, 2021</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.3390/jlpea10040034">Simple Scheme for the Implementation of Low Voltage Fully Differential Amplifiers without Output Common-Mode Feedback Network</a>
+      <span><strong>M. Renteria-Pinon</strong>, J. Ramirez-Angulo, and A. Diaz-Sanchez</span>
+      <span><em>Journal of Low Power Electronics and Applications</em>, 2020</span>
+    </li>
   </ul>
   <h2>Conferences</h2>
   <ul class="pubs">
-    <!-- Add conference papers here as <li> entries, in the same format as the journal above -->
+    <li>
+      <a href="https://doi.org/10.1109/COINS65080.2025.11125735">Privacy by Design via Novel Memory Technologies</a>
+      <span>H. Das, <strong>M. Renteria-Pinon</strong>, N. Gong, and J. Liu</span>
+      <span><em>IEEE International Conference on Omni-layer Intelligent Systems (COINS)</em>, 2025</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.1109/IGSC64514.2024.00025">Flexible Bit-Truncation Memory for Low-Power Quality-Adaptive Video and Deep Learning Storage</a>
+      <span>W. Oswald, M. S. Hossain, K. Mooney, <strong>M. Renteria-Pinon</strong>, M. B. Hossain, M. Shaban, J. Wang, and N. Gong</span>
+      <span><em>IEEE International Green and Sustainable Computing Conference (IGSC)</em>, 2024</span>
+    </li>
+    <li>
+      <a href="https://doi.org/10.1109/ISVLSI61997.2024.00085">Low-power and Computing-free Privacy Design for IoT Systems</a>
+      <span>H. Sun, K. Mooney, <strong>M. Renteria-Pinon</strong>, T. Ji, H. Das, N. Gong, and J. Liu</span>
+      <span><em>IEEE Computer Society Annual Symposium on VLSI (ISVLSI)</em>, 2024</span>
+    </li>
   </ul>
 </section>
 
 <section id="teaching">
-  <h2>Teaching</h2>
-  <ul>
-    <li>Course number and name, your role, semester.</li>
-  </ul>
+  <h2>Courses</h2>
+  <div class="courses">
+    <article class="course">
+      <p class="code">EE 317</p>
+      <h3>Semiconductor Devices and Electronics I</h3>
+      <p class="level">Undergraduate</p>
+      <ul class="terms" aria-label="Semesters"><li>Spring 2027</li></ul>
+    </article>
+    <article class="course">
+      <p class="code">EE 485 / 523</p>
+      <h3>Analog VLSI Design</h3>
+      <p class="level">Undergraduate and graduate</p>
+      <ul class="terms" aria-label="Semesters"><li>Spring 2027</li><li>Spring 2025</li></ul>
+    </article>
+    <article class="course">
+      <p class="code">EE 480 / 510</p>
+      <h3>Introduction to VLSI</h3>
+      <p class="level">Undergraduate and graduate</p>
+      <ul class="terms" aria-label="Semesters"><li>Fall 2026</li><li>Fall 2025</li><li>Fall 2024</li></ul>
+    </article>
+    <article class="course">
+      <p class="code">EE 467 / 567</p>
+      <h3>ARM SoC Design</h3>
+      <p class="level">Undergraduate and graduate</p>
+      <ul class="terms" aria-label="Semesters"><li>Fall 2026</li></ul>
+    </article>
+    <article class="course">
+      <p class="code">EE 412 / 512</p>
+      <h3>ASIC Design</h3>
+      <p class="level">Undergraduate and graduate</p>
+      <ul class="terms" aria-label="Semesters"><li>Spring 2025</li></ul>
+    </article>
+  </div>
 </section>
 </main>
 </div>
